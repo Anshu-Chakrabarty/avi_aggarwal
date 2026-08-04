@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Enable JS-only reveal animations. Without JS this class is never added,
+     so all content stays visible by default (the page is never blank). -->
+<script>document.documentElement.className += " js";</script>
+
+<!-- ============================================================
+     SEO METADATA
+     Canonical URL is a placeholder.
+     REPLACE https://YOUR-PERSONAL-DOMAIN.com/ once the personal
+     domain has been selected. Also update the og:url, canonical,
+     JSON-LD "url", and the og:image path below.
+     ============================================================ -->
+<title>Avi Agarwal | Marketing Operator, Growth Strategist &amp; SaaS Founder</title>
+<meta name="description" content="Meet Avishek &ldquo;Avi&rdquo; Agarwal, a marketing operator, agency leader and SaaS founder with experience spanning technology, marketing attribution, global digital services, programmatic advertising and agency operations." />
+<meta name="author" content="Avishek Agarwal" />
+<meta name="theme-color" content="#f3efe7" />
+<link rel="canonical" href="https://YOUR-PERSONAL-DOMAIN.com/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Avi Agarwal — Strategy, Execution and Marketing Technology" />
+<meta property="og:description" content="Marketing operator, growth strategist and founder of Serpulix, with experience spanning computer science, early internet businesses, global telecommunications, programmatic advertising and digital agency operations." />
+<meta property="og:url" content="https://YOUR-PERSONAL-DOMAIN.com/" />
+<meta property="profile:first_name" content="Avishek" />
+<meta property="profile:last_name" content="Agarwal" />
+<!-- Social share image (1200x630). The file ships at images/avi-agarwal-og.jpg.
+     The URL must be ABSOLUTE for link previews to work — replace the domain below
+     with your real domain at launch (same as the canonical URL above). -->
+<meta property="og:image" content="https://YOUR-PERSONAL-DOMAIN.com/images/avi-agarwal-og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Avi Agarwal — I build the systems behind better marketing execution." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Avi Agarwal — Strategy, Execution and Marketing Technology" />
+<meta name="twitter:description" content="Marketing operator, growth strategist and founder of Serpulix." />
+<meta name="twitter:image" content="https://YOUR-PERSONAL-DOMAIN.com/images/avi-agarwal-og.jpg" />
+
+<!-- Fonts: one editorial serif (Fraunces) + one modern grotesque sans (Archivo). -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet" />
+
+<style>
+/* ==========================================================================
+   DESIGN TOKENS
+   Palette: warm stone paper, deep ink text, a single oxidized-bronze accent,
+   and quiet graphite neutrals. One accent only — the businesses read as one
+   ecosystem, not competing brand colors.
+   ========================================================================== */
+:root{
+  --stone:      #f3efe7;   /* page background — warm off-white */
+  --paper:      #faf7f1;   /* raised panels */
+  --paper-2:    #ede8dd;   /* recessed bands */
+  --ink:        #1b1a17;   /* primary text */
+  --ink-2:      #57534b;   /* secondary text */
+  --ink-3:      #8f897d;   /* tertiary / labels */
+  --line:       #d8d1c3;   /* hairline rules */
+  --line-strong:#c3baa8;
+  --bronze:     #986b3a;   /* the single accent */
+  --bronze-deep:#7e5629;
+  --dark:       #171613;   /* inverted section ink */
+  --dark-2:     #23211c;
+  --on-dark:    #efe9dd;
+  --on-dark-2:  #b7af9f;
+
+  --maxw: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:hidden; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+
+body{
+  margin:0;
+  background:var(--stone);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:clamp(1rem, .96rem + .2vw, 1.075rem);
+  line-height:1.65;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+
+h1,h2,h3,h4{ font-family:var(--serif); font-weight:400; margin:0; line-height:1.08; letter-spacing:-.01em; }
+p{ margin:0; }
+a{ color:inherit; text-decoration:none; }
+
+img{ max-width:100%; display:block; }
+
+::selection{ background:var(--bronze); color:#fff; }
+
+/* Shared layout helpers ---------------------------------------------------- */
+.wrap{ width:100%; max-width:var(--maxw); margin-inline:auto; padding-inline:var(--gutter); }
+.section{ padding-block:clamp(4.5rem, 9vw, 8.5rem); position:relative; }
+
+.eyebrow{
+  font-family:var(--sans);
+  font-size:.72rem;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  font-weight:600;
+  color:var(--bronze-deep);
+}
+.eyebrow--muted{ color:var(--ink-3); }
+
+.rule{ height:1px; background:var(--line); border:0; margin:0; }
+
+/* Accessibility: focus + skip link ---------------------------------------- */
+a:focus-visible, button:focus-visible{
+  outline:2px solid var(--bronze);
+  outline-offset:3px;
+  border-radius:2px;
+}
+.skip{
+  position:absolute; left:-999px; top:0; z-index:200;
+  background:var(--ink); color:var(--on-dark);
+  padding:.75rem 1.25rem; font-size:.85rem; letter-spacing:.02em;
+}
+.skip:focus{ left:.75rem; top:.75rem; }
+
+/* ==========================================================================
+   NAVIGATION — compact, sticky, integrated
+   ========================================================================== */
+.nav{
+  position:sticky; top:0; z-index:100;
+  background:color-mix(in srgb, var(--stone) 86%, transparent);
+  backdrop-filter:saturate(1.1) blur(10px);
+  -webkit-backdrop-filter:saturate(1.1) blur(10px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s var(--ease), background .3s var(--ease);
+}
+.nav.is-stuck{ border-bottom-color:var(--line); }
+.nav__inner{
+  max-width:var(--maxw); margin-inline:auto;
+  padding:.85rem var(--gutter);
+  display:flex; align-items:center; justify-content:space-between; gap:1rem;
+}
+.brand{ display:inline-flex; align-items:baseline; gap:.55rem; font-family:var(--serif); font-size:1.12rem; letter-spacing:-.01em; }
+.brand__mark{
+  font-family:var(--sans); font-weight:600; font-size:.72rem; letter-spacing:.12em;
+  color:var(--bronze-deep); border:1px solid var(--line-strong);
+  padding:.2rem .4rem; border-radius:3px;
+}
+.nav__links{ display:flex; align-items:center; gap:clamp(1rem,2.4vw,2.1rem); }
+.nav__links a{
+  font-size:.82rem; letter-spacing:.02em; color:var(--ink-2); position:relative; padding:.25rem 0;
+  transition:color .2s var(--ease);
+}
+.nav__links a::after{
+  content:""; position:absolute; left:0; bottom:-2px; height:1px; width:0; background:var(--bronze);
+  transition:width .28s var(--ease);
+}
+.nav__links a:hover{ color:var(--ink); }
+.nav__links a:hover::after, .nav__links a.is-active::after{ width:100%; }
+.nav__links a.is-active{ color:var(--ink); }
+
+.nav__cta{
+  font-size:.82rem; letter-spacing:.02em; color:var(--ink);
+  border:1px solid var(--ink); padding:.5rem .95rem; border-radius:2px;
+  transition:background .22s var(--ease), color .22s var(--ease);
+}
+.nav__cta:hover{ background:var(--ink); color:var(--stone); }
+
+.nav__toggle{
+  display:none; background:none; border:0; cursor:pointer; padding:.4rem; margin:-.4rem;
+  color:var(--ink);
+}
+.nav__toggle svg{ display:block; }
+
+@media (max-width: 860px){
+  .nav__links, .nav__cta{ display:none; }
+  .nav__toggle{ display:inline-flex; }
+  .nav__panel{
+    position:fixed; top:0; right:0; bottom:0; left:auto;
+    width:min(84vw, 340px); height:100vh; height:100dvh;
+    background:var(--paper); border-left:1px solid var(--line);
+    transform:translateX(100%); transition:transform .38s var(--ease);
+    z-index:150; display:flex; flex-direction:column; padding:5.5rem 2rem 2rem;
+    box-shadow:-30px 0 60px -30px rgba(0,0,0,.25);
+  }
+  .nav__panel.is-open{ transform:translateX(0); }
+  .nav__panel a{ font-family:var(--serif); font-size:1.6rem; padding:.55rem 0; border-bottom:1px solid var(--line); color:var(--ink); }
+  .nav__panel a:last-of-type{ border-bottom:0; }
+  .nav__panel .nav__panel-call{ margin-top:auto; font-family:var(--sans); font-size:.95rem; color:var(--bronze-deep); }
+  .nav__scrim{
+    position:fixed; inset:0; background:rgba(23,22,19,.42); opacity:0; pointer-events:none;
+    transition:opacity .3s var(--ease); z-index:140;
+  }
+  .nav__scrim.is-open{ opacity:1; pointer-events:auto; }
+  .nav__close{
+    position:absolute; top:1.25rem; right:1.5rem; background:none; border:0; cursor:pointer; color:var(--ink); padding:.4rem;
+  }
+}
+
+/* ==========================================================================
+   OPENING — editorial composition (no centered hero, no circular photo)
+   ========================================================================== */
+.hero{ padding-top:clamp(2.5rem,6vw,4.5rem); padding-bottom:0; }
+.hero__grid{
+  display:grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap:clamp(2rem, 5vw, 5rem);
+  align-items:end;
+}
+.hero__label{ display:flex; align-items:center; gap:.9rem; margin-bottom:clamp(1.5rem,3vw,2.4rem); }
+.hero__label span{ font-size:.75rem; letter-spacing:.22em; text-transform:uppercase; color:var(--ink-3); font-weight:500; }
+.hero__label .tick{ height:1px; width:clamp(2rem,6vw,4rem); background:var(--line-strong); }
+
+.hero__name{
+  font-size:clamp(2.9rem, 8.5vw, 6.3rem);
+  line-height:.94;
+  letter-spacing:-.025em;
+  font-weight:400;
+}
+.hero__name em{ font-style:italic; color:var(--bronze-deep); }
+.hero__head{
+  margin-top:clamp(1.1rem,2.4vw,1.9rem);
+  font-family:var(--sans);
+  font-weight:500;
+  font-size:clamp(1.05rem, 1.15rem + .4vw, 1.55rem);
+  line-height:1.3;
+  letter-spacing:-.01em;
+  color:var(--ink);
+  max-width:22ch;
+}
+.hero__statement{
+  margin-top:clamp(1.4rem,2.6vw,1.9rem);
+  color:var(--ink-2);
+  font-size:clamp(1rem,1rem + .25vw,1.15rem);
+  line-height:1.62;
+  max-width:46ch;
+}
+.hero__actions{ display:flex; flex-wrap:wrap; gap:.75rem 1rem; margin-top:clamp(1.8rem,3vw,2.4rem); align-items:center; }
+.btn{
+  display:inline-flex; align-items:center; gap:.6rem;
+  font-family:var(--sans); font-size:.88rem; letter-spacing:.01em; font-weight:500;
+  padding:.8rem 1.35rem; border-radius:2px; cursor:pointer;
+  transition:transform .2s var(--ease), background .22s var(--ease), color .22s var(--ease), border-color .22s var(--ease);
+}
+.btn--solid{ background:var(--ink); color:var(--stone); border:1px solid var(--ink); }
+.btn--solid:hover{ background:var(--bronze-deep); border-color:var(--bronze-deep); }
+.btn--ghost{ background:transparent; color:var(--ink); border:1px solid var(--line-strong); }
+.btn--ghost:hover{ border-color:var(--ink); }
+.btn--text{ padding:.8rem .2rem; color:var(--ink-2); border-bottom:1px solid transparent; border-radius:0; }
+.btn--text:hover{ color:var(--ink); border-bottom-color:var(--bronze); }
+.btn .arrow{ transition:transform .22s var(--ease); }
+.btn:hover .arrow{ transform:translateX(3px); }
+
+/* Portrait — vertical editorial treatment, rectangular, offset frame */
+.portrait{
+  position:relative; aspect-ratio:4/5; width:100%;
+  background:var(--paper-2);
+  border:1px solid var(--line);
+  overflow:hidden;
+}
+.portrait::before{ /* thin bronze offset accent line */
+  content:""; position:absolute; inset:-1px auto -1px -1px; width:3px; background:var(--bronze);
+  z-index:3;
+}
+.portrait img{
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 28%;
+  filter:grayscale(.12) contrast(1.02);
+}
+/* Designed fallback — shown only if the image is absent or fails to load.
+   TO ADD THE REAL PHOTO: place the file at images/avi-agarwal-headshot.jpg
+   (a vertical/portrait crop works best). No other change is required. */
+.portrait__fallback{
+  position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between;
+  padding:1.4rem; background:
+    repeating-linear-gradient(135deg, rgba(152,107,58,.05) 0 2px, transparent 2px 26px),
+    linear-gradient(180deg, var(--paper-2), var(--paper));
+}
+.portrait.has-img .portrait__fallback{ display:none; }
+.portrait__mono{
+  font-family:var(--serif); font-size:clamp(3.4rem,10vw,5.6rem); line-height:1; color:var(--line-strong);
+  align-self:flex-end; margin-top:auto;
+}
+.portrait__meta{ display:flex; justify-content:space-between; align-items:flex-end; }
+.portrait__meta small{ font-size:.66rem; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-3); max-width:14ch; line-height:1.4; }
+.portrait__tag{ font-size:.62rem; letter-spacing:.18em; text-transform:uppercase; color:var(--bronze-deep); }
+
+/* Four-phase motif — fine-line progression Strategy→Execution→Intelligence→Growth */
+.phases{ margin-top:clamp(3rem,6vw,5rem); border-top:1px solid var(--line); }
+.phases__track{
+  display:grid; grid-template-columns:repeat(4,1fr);
+  position:relative;
+}
+.phase{
+  padding:1.5rem 0 0; position:relative;
+  border-right:1px solid var(--line);
+}
+.phase:last-child{ border-right:0; }
+.phase__node{ position:absolute; top:-4px; left:0; width:7px; height:7px; border-radius:50%; background:var(--bronze); }
+.phase:nth-child(1) .phase__node{ opacity:.35; }
+.phase:nth-child(2) .phase__node{ opacity:.55; }
+.phase:nth-child(3) .phase__node{ opacity:.78; }
+.phase:nth-child(4) .phase__node{ opacity:1; }
+.phase__i{ font-family:var(--sans); font-size:.7rem; letter-spacing:.2em; color:var(--ink-3); }
+.phase__t{ font-family:var(--serif); font-size:clamp(1.1rem,2.4vw,1.5rem); margin-top:.3rem; }
+.phase__d{ font-size:.82rem; color:var(--ink-2); margin-top:.4rem; max-width:20ch; }
+
+@media (max-width: 860px){
+  .hero__grid{ grid-template-columns:1fr; align-items:start; }
+  .hero__portrait{ order:-1; max-width:min(74%, 320px); }
+  .portrait__meta{ flex-direction:column; align-items:flex-start; gap:.5rem; }
+  .portrait__meta .portrait__tag{ display:none; }
+  .phases__track{ grid-template-columns:1fr 1fr; }
+  .phase{ padding-top:1.3rem; }
+  .phase:nth-child(2){ border-right:0; }
+  .phase:nth-child(1),.phase:nth-child(2){ border-bottom:1px solid var(--line); padding-bottom:1.3rem; }
+  .phase:nth-child(3),.phase:nth-child(4){ padding-top:1.3rem; }
+}
+
+/* ==========================================================================
+   CREDIBILITY SIGNALS — editorial index strip (not four identical cards)
+   ========================================================================== */
+.signals{ padding-block:clamp(3rem,6vw,4.5rem); }
+.signals__grid{
+  display:grid;
+  grid-template-columns:1.1fr 1fr 1fr 1.15fr;
+  gap:0;
+}
+.signal{ padding:0 clamp(1rem,2.2vw,2rem); border-left:1px solid var(--line); }
+.signal:first-child{ padding-left:0; border-left:0; }
+.signal__k{ font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; }
+.signal__v{ font-family:var(--serif); font-size:clamp(1.35rem,2.6vw,1.9rem); margin-top:.5rem; line-height:1.05; }
+.signal__s{ font-size:.85rem; color:var(--ink-2); margin-top:.55rem; line-height:1.45; }
+.signals__note{ margin-top:1.75rem; font-size:.78rem; color:var(--ink-3); letter-spacing:.01em; display:flex; align-items:center; gap:.6rem; }
+.signals__note::before{ content:""; width:1.6rem; height:1px; background:var(--line-strong); flex:none; }
+@media (max-width: 860px){
+  .signals__grid{ grid-template-columns:1fr 1fr; row-gap:2rem; }
+  .signal{ border-left:0; padding:0; }
+  .signal:nth-child(even){ border-left:1px solid var(--line); padding-left:clamp(1rem,4vw,1.5rem); }
+}
+
+/* ==========================================================================
+   PROFILE NARRATIVE — asymmetric editorial with margin annotations
+   ========================================================================== */
+.profile{ background:var(--paper); border-block:1px solid var(--line); }
+.profile__lead{
+  display:grid; grid-template-columns:1fr; gap:clamp(2rem,4vw,3.5rem); margin-bottom:clamp(2.5rem,5vw,4rem);
+}
+.section-statement{
+  font-family:var(--serif); font-weight:400;
+  font-size:clamp(1.9rem, 4.4vw, 3.6rem);
+  line-height:1.06; letter-spacing:-.02em; max-width:20ch;
+}
+.section-statement em{ font-style:italic; color:var(--bronze-deep); }
+
+.profile__body{
+  display:grid; grid-template-columns: 1fr minmax(0, 3fr); gap:clamp(1.5rem,4vw,4rem);
+}
+.profile__margin{ position:relative; }
+.profile__margin .annot{
+  font-size:.78rem; color:var(--ink-3); letter-spacing:.02em; line-height:1.55;
+  padding-top:.4rem; border-top:1px solid var(--line-strong);
+}
+.profile__margin .annot strong{ display:block; font-family:var(--serif); font-size:1.05rem; color:var(--ink); letter-spacing:0; margin-bottom:.35rem; }
+.profile__prose p{ color:var(--ink-2); font-size:clamp(1.02rem,1rem + .3vw,1.18rem); line-height:1.68; }
+.profile__prose p + p{ margin-top:1.4rem; }
+.profile__prose .lead-in{ color:var(--ink); }
+.hl{ color:var(--ink); border-bottom:1px solid var(--bronze); padding-bottom:1px; font-weight:500; }
+
+.pull{
+  font-family:var(--serif); font-size:clamp(1.35rem,2.8vw,2rem); line-height:1.2; color:var(--ink);
+  margin:2rem 0; padding-left:1.4rem; border-left:2px solid var(--bronze); letter-spacing:-.01em;
+}
+
+/* progression chips Strategy→Execution→Intelligence→Growth */
+.progression{ display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .7rem; margin-top:2.5rem; }
+.progression span{ font-family:var(--sans); font-size:.74rem; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-2); }
+.progression .arw{ color:var(--bronze); }
+.progression span:last-of-type{ color:var(--bronze-deep); font-weight:600; }
+
+@media (max-width: 780px){
+  .profile__body{ grid-template-columns:1fr; }
+  .profile__margin{ order:2; }
+}
+
+/* ==========================================================================
+   JOURNEY — connected editorial chapters (not a résumé dot-timeline)
+   ========================================================================== */
+.journey__head{ display:grid; grid-template-columns: 1.4fr 1fr; gap:2rem; align-items:end; margin-bottom:clamp(2.5rem,5vw,4rem); }
+.journey__head h2{ font-size:clamp(2rem,4.6vw,3.4rem); letter-spacing:-.02em; max-width:16ch; }
+.journey__head p{ color:var(--ink-2); font-size:1rem; line-height:1.6; }
+
+.era{
+  position:relative;
+  display:grid;
+  grid-template-columns: minmax(0,.9fr) minmax(0,2.1fr);
+  gap:clamp(1.25rem,4vw,3.5rem);
+  padding:clamp(2rem,4vw,3rem) 0;
+  border-top:1px solid var(--line);
+}
+.era:last-child{ border-bottom:1px solid var(--line); }
+.era__rail{ position:relative; }
+.era__num{
+  font-family:var(--serif); font-size:clamp(3rem,7vw,5.2rem); line-height:.9; color:var(--ink);
+  letter-spacing:-.03em;
+}
+.era__num::first-letter{ color:var(--bronze-deep); }
+.era__kicker{ font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; margin-top:1rem; max-width:22ch; line-height:1.5; }
+.era__connector{ /* fine line from fragmentation toward connection */
+  position:absolute; left:.15rem; top:.4rem; bottom:-.4rem; width:1px;
+  background:linear-gradient(var(--line-strong), var(--line));
+  display:none;
+}
+.era__title{ font-size:clamp(1.4rem,2.8vw,2.05rem); letter-spacing:-.01em; margin-bottom:1rem; max-width:24ch; }
+.era__title .stage{ font-family:var(--sans); display:block; font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-3); font-weight:600; margin-bottom:.7rem; }
+.era__copy p{ color:var(--ink-2); line-height:1.66; }
+.era__copy p + p{ margin-top:1rem; }
+.era__copy .co{ color:var(--ink); font-weight:500; }
+.era__scale{ margin-top:1.3rem; display:inline-flex; align-items:baseline; gap:1.4rem; padding-top:1rem; border-top:1px solid var(--line); }
+.era__scale b{ font-family:var(--serif); font-weight:400; font-size:clamp(1.6rem,3.4vw,2.4rem); color:var(--ink); }
+.era__scale small{ display:block; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-3); margin-top:.2rem; }
+
+@media (max-width: 780px){
+  .era{ grid-template-columns:1fr; gap:.6rem; padding-block:2.2rem; }
+  .era__rail{ display:flex; align-items:baseline; gap:1.1rem; }
+  .era__num{ font-size:3.2rem; }
+  .era__kicker{ margin-top:0; align-self:center; }
+  .era__scale{ gap:1rem; flex-wrap:wrap; }
+}
+
+/* ==========================================================================
+   CURRENT ROLES — asymmetric editorial split (not two matching cards)
+   ========================================================================== */
+.roles{ background:var(--paper-2); border-block:1px solid var(--line); }
+.roles__intro{ max-width:52ch; color:var(--ink-2); margin-top:1.25rem; font-size:1.05rem; line-height:1.6; }
+.roles__grid{ display:grid; grid-template-columns: 1.5fr 1fr; gap:0; margin-top:clamp(2.5rem,5vw,4rem); border-top:1px solid var(--line-strong); }
+.role{ padding:clamp(1.8rem,3vw,2.8rem) 0; }
+.role--feature{ padding-right:clamp(2rem,4vw,4rem); border-right:1px solid var(--line-strong); }
+.role--stack{ padding-left:clamp(1.5rem,3vw,3rem); }
+.role__co{ font-family:var(--serif); font-size:clamp(1.6rem,3vw,2.3rem); line-height:1.05; }
+.role__title{ font-size:.78rem; letter-spacing:.16em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; margin-top:.7rem; }
+.role__desc{ color:var(--ink-2); margin-top:1.1rem; line-height:1.62; }
+.role__desc + .role__desc{ margin-top:.9rem; }
+.role__links{ display:flex; flex-wrap:wrap; gap:1.2rem; margin-top:1.4rem; }
+.linkline{ display:inline-flex; align-items:center; gap:.5rem; font-size:.85rem; font-weight:500; color:var(--ink); border-bottom:1px solid var(--line-strong); padding-bottom:2px; transition:border-color .22s var(--ease), color .22s var(--ease); }
+.linkline:hover{ border-color:var(--bronze); color:var(--bronze-deep); }
+.linkline .arrow{ transition:transform .22s var(--ease); }
+.linkline:hover .arrow{ transform:translate(2px,-2px); }
+.role--stack .role + .role{ border-top:1px solid var(--line); }
+@media (max-width: 780px){
+  .roles__grid{ grid-template-columns:1fr; }
+  .role--feature{ border-right:0; padding-right:0; border-bottom:1px solid var(--line-strong); }
+  .role--stack{ padding-left:0; }
+}
+
+/* ==========================================================================
+   COMPANY ECOSYSTEM — Serpulix feature + connected index (not 4 clones)
+   ========================================================================== */
+.eco__head{ max-width:56ch; }
+.eco__head p{ color:var(--ink-2); margin-top:1.25rem; font-size:1.05rem; line-height:1.62; }
+
+.eco__grid{ display:grid; grid-template-columns: 1.1fr .9fr; gap:clamp(1.5rem,3vw,2.5rem); margin-top:clamp(2.5rem,5vw,3.5rem); }
+
+/* Serpulix feature panel */
+.feature{
+  position:relative; background:var(--dark); color:var(--on-dark);
+  padding:clamp(1.8rem,4vw,3rem); overflow:hidden; display:flex; flex-direction:column;
+}
+.feature::after{ /* converging systems lines motif */
+  content:""; position:absolute; right:-20%; top:-20%; width:70%; height:140%;
+  background:
+    repeating-linear-gradient(115deg, rgba(152,107,58,.14) 0 1px, transparent 1px 34px);
+  pointer-events:none;
+}
+.feature__status{ display:inline-flex; align-items:center; gap:.5rem; font-size:.7rem; letter-spacing:.2em; text-transform:uppercase; color:#d9b483; }
+.feature__status .dot{ width:6px; height:6px; border-radius:50%; background:#d9b483; box-shadow:0 0 0 0 rgba(217,180,131,.7); animation:pulse 2.6s var(--ease) infinite; }
+@keyframes pulse{ 0%{box-shadow:0 0 0 0 rgba(217,180,131,.6);} 70%{box-shadow:0 0 0 8px rgba(217,180,131,0);} 100%{box-shadow:0 0 0 0 rgba(217,180,131,0);} }
+.feature__name{ font-family:var(--serif); font-size:clamp(2.4rem,5vw,3.6rem); margin-top:1.2rem; letter-spacing:-.02em; color:var(--on-dark); }
+.feature__pos{ font-family:var(--sans); font-size:.82rem; letter-spacing:.16em; text-transform:uppercase; color:#c9a06f; margin-top:.6rem; }
+.feature__desc{ color:var(--on-dark-2); margin-top:1.3rem; line-height:1.62; max-width:44ch; position:relative; }
+.feature__desc + .feature__desc{ margin-top:.9rem; }
+.feature__chips{ display:flex; flex-wrap:wrap; gap:.4rem; margin-top:1.4rem; }
+.feature__chips span{ font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:#cdbfa8; border:1px solid rgba(207,191,168,.28); padding:.3rem .55rem; border-radius:2px; }
+.feature__cta{ margin-top:auto; padding-top:1.8rem; }
+.feature .linkline{ color:var(--on-dark); border-color:rgba(207,191,168,.4); }
+.feature .linkline:hover{ color:#e7c397; border-color:#c9a06f; }
+/* Serpulix logo can replace .feature__name text later:
+   <img src="images/serpulix-logo.svg" alt="Serpulix" class="feature__logo"> */
+
+/* Supporting businesses — editorial index */
+.eco__index{ display:flex; flex-direction:column; border-top:1px solid var(--line-strong); }
+.venture{ padding:clamp(1.3rem,2.6vw,1.9rem) 0; border-bottom:1px solid var(--line); }
+.venture__top{ display:flex; align-items:baseline; justify-content:space-between; gap:1rem; }
+.venture__name{ font-family:var(--serif); font-size:clamp(1.4rem,2.6vw,1.85rem); line-height:1.05; }
+.venture__pos{ font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; text-align:right; max-width:16ch; line-height:1.4; flex:none; }
+.venture__desc{ color:var(--ink-2); margin-top:.8rem; line-height:1.58; font-size:.96rem; }
+.venture__cta{ margin-top:1rem; }
+/* Each venture can take a local logo, e.g.:
+   <img src="images/brandmirchi-logo.svg" alt="Brandmirchi" class="venture__logo">
+   Place logo files under images/ and do not hotlink remote logos. */
+
+@media (max-width: 860px){
+  .eco__grid{ grid-template-columns:1fr; }
+  .venture__pos{ text-align:left; }
+}
+
+/* ==========================================================================
+   SERPULIX NARRATIVE BRIDGE — dark, memorable, systems movement
+   ========================================================================== */
+.bridge{ background:var(--dark); color:var(--on-dark); position:relative; overflow:hidden; }
+.bridge__lines{ position:absolute; inset:0; width:100%; height:100%; opacity:.5; }
+.bridge__inner{ position:relative; z-index:2; }
+.bridge__eyebrow{ color:#c9a06f; }
+.bridge h2{ font-size:clamp(2.1rem,5vw,4rem); letter-spacing:-.025em; max-width:18ch; margin-top:1.5rem; color:var(--on-dark); }
+.bridge__grid{ display:grid; grid-template-columns: 1fr 1fr; gap:clamp(1.5rem,4vw,4rem); margin-top:clamp(2.2rem,4vw,3.4rem); align-items:start; }
+.bridge__grid p{ color:var(--on-dark-2); line-height:1.7; font-size:clamp(1rem,1rem + .25vw,1.14rem); }
+.bridge__grid p + p{ margin-top:1.3rem; }
+.bridge__grid .kb{ color:var(--on-dark); font-weight:500; }
+.bridge__aim{ font-family:var(--serif); font-size:clamp(1.5rem,3vw,2.2rem); line-height:1.25; color:var(--on-dark); letter-spacing:-.01em; }
+.bridge__aim em{ font-style:italic; color:#dcb684; }
+@media (max-width:780px){ .bridge__grid{ grid-template-columns:1fr; } }
+
+/* ==========================================================================
+   AREAS OF CONTRIBUTION — one connected operating system (ruled grid)
+   ========================================================================== */
+.value__head{ display:grid; grid-template-columns: 1fr 1fr; gap:2rem; align-items:end; margin-bottom:clamp(2rem,4vw,3rem); }
+.value__head h2{ font-size:clamp(2rem,4.4vw,3.2rem); letter-spacing:-.02em; }
+.value__head p{ color:var(--ink-2); line-height:1.6; }
+.value__system{
+  display:grid; grid-template-columns:repeat(3,1fr);
+  border:1px solid var(--line-strong);
+}
+.vcell{ padding:clamp(1.4rem,2.6vw,2rem); border-right:1px solid var(--line); border-bottom:1px solid var(--line); position:relative; transition:background .3s var(--ease); }
+.vcell:nth-child(3n){ border-right:0; }
+.vcell:nth-child(n+4){ }
+.value__system .vcell:nth-last-child(-n+3){ border-bottom:0; }
+.vcell:hover{ background:var(--paper); }
+.vcell__i{ font-family:var(--sans); font-size:.72rem; letter-spacing:.16em; color:var(--bronze-deep); font-weight:600; }
+.vcell__t{ font-family:var(--serif); font-size:clamp(1.2rem,2.2vw,1.55rem); margin-top:.7rem; letter-spacing:-.01em; }
+.vcell__d{ color:var(--ink-2); font-size:.92rem; margin-top:.65rem; line-height:1.55; }
+.vcell__node{ position:absolute; top:1.5rem; right:1.4rem; width:6px; height:6px; border-radius:50%; border:1px solid var(--bronze); }
+@media (max-width: 860px){
+  .value__head{ grid-template-columns:1fr; }
+  .value__system{ grid-template-columns:1fr 1fr; }
+  .vcell:nth-child(3n){ border-right:1px solid var(--line); }
+  .vcell:nth-child(2n){ border-right:0; }
+  .value__system .vcell:nth-last-child(-n+3){ border-bottom:1px solid var(--line); }
+  .value__system .vcell:nth-last-child(-n+2){ border-bottom:0; }
+}
+@media (max-width: 520px){
+  .value__system{ grid-template-columns:1fr; }
+  .vcell{ border-right:0 !important; border-bottom:1px solid var(--line) !important; }
+  .value__system .vcell:last-child{ border-bottom:0 !important; }
+}
+
+/* ==========================================================================
+   OPERATING PHILOSOPHY — calm typographic moment
+   ========================================================================== */
+.philo{ background:var(--paper); border-block:1px solid var(--line); }
+.philo__grid{ display:grid; grid-template-columns: minmax(0,.35fr) minmax(0,1fr); gap:clamp(1.5rem,4vw,4rem); align-items:start; }
+.philo__label{ font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; padding-top:.6rem; }
+.philo__primary{ font-family:var(--serif); font-size:clamp(1.7rem,3.8vw,3rem); line-height:1.18; letter-spacing:-.02em; }
+.philo__primary em{ font-style:italic; color:var(--bronze-deep); }
+.philo__secondary{ color:var(--ink-2); font-size:clamp(1.05rem,1rem + .35vw,1.25rem); line-height:1.6; margin-top:2rem; max-width:52ch; }
+@media (max-width:780px){ .philo__grid{ grid-template-columns:1fr; gap:1.5rem; } }
+
+/* ==========================================================================
+   CONNECT — editorial conclusion (no gradient CTA)
+   ========================================================================== */
+.connect{ background:var(--dark); color:var(--on-dark); }
+.connect__grid{ display:grid; grid-template-columns: 1.2fr 1fr; gap:clamp(2rem,5vw,4.5rem); align-items:end; }
+.connect h2{ font-size:clamp(2.2rem,5.2vw,4.1rem); letter-spacing:-.025em; color:var(--on-dark); max-width:16ch; }
+.connect p{ color:var(--on-dark-2); margin-top:1.5rem; line-height:1.65; max-width:48ch; font-size:1.05rem; }
+.connect__actions{ display:flex; flex-direction:column; gap:1.1rem; }
+.connect__phone{ font-family:var(--serif); font-size:clamp(2rem,5vw,3.1rem); letter-spacing:-.01em; color:var(--on-dark); display:inline-block; transition:color .22s var(--ease); }
+.connect__phone:hover{ color:#e7c397; }
+.connect__phone small{ display:block; font-family:var(--sans); font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:#c9a06f; margin-bottom:.5rem; }
+.connect__btns{ display:flex; flex-wrap:wrap; gap:.8rem; margin-top:.5rem; }
+.btn--on-dark{ background:var(--on-dark); color:var(--dark); border:1px solid var(--on-dark); }
+.btn--on-dark:hover{ background:#e7c397; border-color:#e7c397; }
+.btn--on-dark-ghost{ background:transparent; color:var(--on-dark); border:1px solid rgba(207,191,168,.4); }
+.btn--on-dark-ghost:hover{ border-color:#c9a06f; color:#e7c397; }
+@media (max-width:780px){ .connect__grid{ grid-template-columns:1fr; align-items:start; } }
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.footer{ background:var(--dark-2); color:var(--on-dark-2); padding-block:clamp(2.5rem,5vw,3.5rem); }
+.footer__top{ display:grid; grid-template-columns: 1.4fr 1fr; gap:2rem; align-items:start; }
+.footer__name{ font-family:var(--serif); font-size:1.5rem; color:var(--on-dark); }
+.footer__desc{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:#9d968a; margin-top:.6rem; }
+.footer__nav{ display:flex; flex-wrap:wrap; gap:.9rem 1.4rem; justify-content:flex-start; }
+.footer__nav a{ font-size:.85rem; color:var(--on-dark-2); transition:color .2s var(--ease); }
+.footer__nav a:hover{ color:#e7c397; }
+.footer__rule{ height:1px; background:rgba(207,191,168,.18); margin-block:clamp(1.8rem,3vw,2.4rem); border:0; }
+.footer__bottom{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:.8rem; font-size:.8rem; color:#8f887c; }
+@media (max-width:780px){ .footer__top{ grid-template-columns:1fr; } .footer__nav{ justify-content:flex-start; } }
+
+/* ==========================================================================
+   REVEAL MOTION — subtle, respects reduced motion
+   ========================================================================== */
+/* Content is visible by default; only hidden (to animate in) when JS is active. */
+.reveal{ opacity:1; }
+html.js .reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s var(--ease), transform .7s var(--ease); }
+html.js .reveal.is-in{ opacity:1; transform:none; }
+.reveal[data-delay="1"]{ transition-delay:.08s; }
+.reveal[data-delay="2"]{ transition-delay:.16s; }
+.reveal[data-delay="3"]{ transition-delay:.24s; }
+@media (prefers-reduced-motion: reduce){
+  html.js .reveal{ opacity:1 !important; transform:none !important; transition:none !important; }
+  .feature__status .dot{ animation:none; }
+  .btn, .linkline, .nav__links a::after{ transition:none; }
+}
+
+/* ==========================================================================
+   REVISION ADD-ONS — hero descriptor, combined work section, solo role,
+   global footprint visual
+   ========================================================================== */
+.hero__kicker{ margin-top:clamp(1rem,2vw,1.4rem); font-size:.74rem; letter-spacing:.2em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; }
+
+/* Work section: two labelled blocks (Companies I Build / Strategic Roles) */
+.work__block + .work__block{ margin-top:clamp(3.5rem,7vw,6rem); }
+.work__subhead{ display:flex; align-items:baseline; gap:1rem; flex-wrap:wrap; margin-bottom:clamp(1.5rem,3vw,2.2rem); }
+.work__subhead h3{ font-family:var(--serif); font-size:clamp(1.6rem,3.4vw,2.4rem); letter-spacing:-.01em; }
+.work__subhead .n{ font-family:var(--sans); font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-3); font-weight:600; }
+.work__intro{ max-width:56ch; color:var(--ink-2); margin-bottom:clamp(1.8rem,3vw,2.4rem); font-size:1.02rem; line-height:1.6; }
+
+/* Single, featured Strategic Role (Wheeler) */
+.role-solo{ display:grid; grid-template-columns:1fr 1.7fr; gap:clamp(1.25rem,4vw,3.5rem); padding-top:clamp(1.6rem,3vw,2.2rem); border-top:1px solid var(--line-strong); }
+.role-solo__co{ font-family:var(--serif); font-size:clamp(1.6rem,3vw,2.3rem); line-height:1.05; }
+.role-solo__title{ font-size:.76rem; letter-spacing:.16em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; margin-top:.7rem; max-width:22ch; line-height:1.5; }
+.role-solo__desc{ color:var(--ink-2); line-height:1.64; }
+.role-solo__desc + .role-solo__links{ margin-top:1.3rem; }
+@media (max-width:780px){ .role-solo{ grid-template-columns:1fr; gap:.8rem; } }
+
+/* Global footprint — restrained meridian graphic for the Acotel scale story */
+.footprint{ margin-top:1.6rem; padding-top:1.3rem; border-top:1px solid var(--line); display:grid; grid-template-columns:auto 1fr; gap:1.4rem; align-items:center; }
+.footprint svg{ width:132px; height:auto; display:block; }
+.footprint__legend b{ font-family:var(--serif); font-weight:400; font-size:clamp(1.5rem,3vw,2.1rem); color:var(--ink); }
+.footprint__legend small{ display:block; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-3); margin-top:.15rem; }
+.footprint__legend .plus{ color:var(--bronze-deep); }
+@media (max-width:520px){ .footprint{ grid-template-columns:1fr; } .footprint svg{ width:118px; } }
+
+.connect__tel{ margin-top:.4rem; }
+.connect__tel a{ font-size:.9rem; letter-spacing:.02em; color:#c9a06f; border-bottom:1px solid transparent; padding-bottom:1px; transition:border-color .2s var(--ease), color .2s var(--ease); }
+.connect__tel a:hover{ color:#e7c397; border-bottom-color:#c9a06f; }
+
+/* Editorial interludes — the quiet refrain that carries the data→intelligence theme */
+.interlude{ padding-block:clamp(3rem,6vw,5.5rem); text-align:center; }
+.interlude .mark{ display:block; width:30px; height:1px; background:var(--bronze); margin:0 auto 1.6rem; opacity:.85; }
+.interlude p{ font-family:var(--serif); font-style:italic; font-size:clamp(1.4rem,3vw,2.15rem); line-height:1.34; color:var(--ink); max-width:24ch; margin-inline:auto; letter-spacing:-.01em; }
+.interlude p .accent{ color:var(--bronze-deep); font-style:italic; }
+
+/* Two-up venture index for the "companies today" section */
+.venture-grid{ display:grid; grid-template-columns:1fr 1fr; column-gap:clamp(2rem,4vw,4rem); border-top:1px solid var(--line-strong); }
+.venture-grid .venture{ border-bottom:1px solid var(--line); }
+@media (max-width:720px){ .venture-grid{ grid-template-columns:1fr; } }
+
+/* Serpulix vision — reuse dark bridge; give the name room */
+.svision__name{ font-family:var(--serif); font-size:clamp(2.6rem,6vw,4.4rem); letter-spacing:-.02em; color:var(--on-dark); margin-top:1rem; line-height:1; }
+.svision__pos{ font-family:var(--sans); font-size:.8rem; letter-spacing:.16em; text-transform:uppercase; color:#c9a06f; margin-top:.7rem; }
+.svision__grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.5rem,4vw,4rem); margin-top:clamp(2rem,4vw,3rem); align-items:start; }
+.svision__grid p{ color:var(--on-dark-2); line-height:1.7; font-size:clamp(1rem,1rem + .25vw,1.14rem); }
+.svision__grid p + p{ margin-top:1.2rem; }
+.svision__grid .kb{ color:var(--on-dark); font-weight:500; }
+.svision__closing{ font-family:var(--serif); font-size:clamp(1.5rem,3vw,2.15rem); line-height:1.25; color:var(--on-dark); letter-spacing:-.01em; }
+.svision__closing em{ font-style:italic; color:#dcb684; }
+.svision__note{ margin-top:1.4rem; font-size:.92rem; color:var(--on-dark-2); line-height:1.6; }
+.svision__cta{ margin-top:1.8rem; }
+@media (max-width:780px){ .svision__grid{ grid-template-columns:1fr; } }
+
+/* Chapter takeaway — makes the evolution of thinking explicit */
+.era__lesson{ margin-top:1.3rem; padding-top:1rem; border-top:1px solid var(--line); display:flex; gap:.85rem; align-items:baseline; }
+.era__lesson .k{ font-size:.64rem; letter-spacing:.18em; text-transform:uppercase; color:var(--bronze-deep); font-weight:600; flex:none; padding-top:.15rem; }
+.era__lesson .t{ font-family:var(--serif); font-style:italic; font-size:clamp(1.02rem,1rem + .3vw,1.22rem); color:var(--ink); line-height:1.4; }
+@media (max-width:560px){ .era__lesson{ flex-direction:column; gap:.35rem; } }
+
+/* The "waves" timeline — industry evolution as context, not a checklist */
+.timeline{ background:var(--paper); border-block:1px solid var(--line); }
+.timeline__head{ max-width:60ch; margin-bottom:clamp(2rem,4vw,3rem); }
+.timeline__head h2{ font-size:clamp(1.9rem,4vw,3rem); letter-spacing:-.02em; }
+.timeline__head p{ color:var(--ink-2); margin-top:1.1rem; line-height:1.6; font-size:1.02rem; }
+.timeline__track{ display:grid; grid-template-columns:repeat(4,1fr); }
+.wave{ position:relative; padding:1.5rem clamp(1rem,1.8vw,1.6rem) 1.5rem 0; border-top:1px solid var(--line-strong); border-right:1px solid var(--line); }
+.wave::before{ content:""; position:absolute; top:-4px; left:0; width:7px; height:7px; border-radius:50%; background:var(--bronze); }
+.wave:nth-child(4n){ border-right:0; padding-right:0; }
+.wave__era{ font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); font-weight:600; }
+.wave__name{ font-family:var(--serif); font-size:clamp(1.15rem,2vw,1.5rem); margin-top:.4rem; letter-spacing:-.01em; }
+.wave__items{ font-size:.82rem; color:var(--ink-2); margin-top:.5rem; line-height:1.5; }
+.timeline__principle{ margin-top:clamp(2.2rem,4.5vw,3rem); font-family:var(--serif); font-size:clamp(1.5rem,3.2vw,2.3rem); line-height:1.22; letter-spacing:-.015em; color:var(--ink); max-width:22ch; }
+.timeline__principle .b{ color:var(--bronze-deep); font-style:italic; }
+.timeline__note{ margin-top:clamp(1.4rem,3vw,1.9rem); font-size:.9rem; color:var(--ink-3); max-width:56ch; line-height:1.6; }
+.philo__coda{ margin-top:clamp(1.8rem,3vw,2.4rem); padding-top:clamp(1.4rem,2.5vw,1.8rem); border-top:1px solid var(--line-strong); font-family:var(--serif); font-size:clamp(1.35rem,2.6vw,1.95rem); line-height:1.28; letter-spacing:-.01em; color:var(--ink); }
+.philo__coda em{ font-style:italic; color:var(--bronze-deep); }
+@media (max-width:820px){ .timeline__track{ grid-template-columns:1fr 1fr; } .wave{ padding-right:clamp(1rem,3vw,1.6rem); border-right:1px solid var(--line); } .wave:nth-child(2n){ border-right:0; padding-right:0; } }
+@media (max-width:480px){ .timeline__track{ grid-template-columns:1fr; } .wave{ border-right:0; padding-right:0; } }
+
+/* Emotional realization — one pause, on dark */
+.moment{ background:var(--dark); color:var(--on-dark); text-align:center; }
+.moment .eyebrow{ color:#c9a06f; }
+.moment__body{ max-width:34ch; margin:1.6rem auto 0; }
+.moment__body p{ font-family:var(--serif); font-size:clamp(1.5rem,3.6vw,2.6rem); line-height:1.28; letter-spacing:-.015em; color:var(--on-dark); }
+.moment__body p + p{ margin-top:1.3rem; }
+.moment__body .soft{ color:var(--on-dark-2); }
+.moment__body .turn{ font-style:italic; color:#dcb684; }
+@media (prefers-reduced-motion: no-preference){ .moment__body p{ transition:none; } }
+
+/* Serpulix positioning triad — the memorable centerpiece */
+.triad{ display:grid; grid-template-columns:repeat(3,1fr); margin:clamp(2rem,4vw,2.8rem) 0; border-top:1px solid rgba(207,191,168,.28); }
+.triad__col{ padding:1.4rem clamp(1rem,2vw,1.6rem) 0 0; border-right:1px solid rgba(207,191,168,.16); }
+.triad__col:last-child{ border-right:0; }
+.triad__k{ font-size:.64rem; letter-spacing:.18em; text-transform:uppercase; color:#c9a06f; font-weight:600; }
+.triad__t{ font-family:var(--serif); font-size:clamp(1.05rem,1.8vw,1.4rem); color:var(--on-dark); margin-top:.55rem; line-height:1.3; }
+.triad__col.is-focus{ position:relative; }
+.triad__col.is-focus .triad__t{ color:#e7c397; }
+.triad__col.is-focus::before{ content:""; position:absolute; top:-1px; left:0; right:1px; height:2px; background:#c9a06f; }
+@media (max-width:640px){ .triad{ grid-template-columns:1fr; } .triad__col{ border-right:0; border-bottom:1px solid rgba(207,191,168,.16); padding:1.1rem 0; } .triad__col:last-child{ border-bottom:0; } .triad__col.is-focus::before{ right:0; width:40px; } }
+</style>
+</head>
+
+<body>
+<a class="skip" href="#profile">Skip to content</a>
+
+<!-- ===================== NAVIGATION ===================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Avi Agarwal — home">
+      <span class="brand__mark" aria-hidden="true">AA</span>
+      <span>Avi Agarwal</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#profile">Profile</a>
+      <a href="#journey">Journey</a>
+      <a href="#companies">Companies</a>
+      <a href="#serpulix">Serpulix</a>
+    </nav>
+    <a class="nav__cta" href="#connect">Connect</a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navPanel">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu — kept OUTSIDE the header element so position:fixed resolves against
+     the viewport (the header's backdrop-filter would otherwise become its containing block). -->
+<div class="nav__scrim" id="navScrim" hidden></div>
+<aside class="nav__panel" id="navPanel" aria-label="Mobile menu" aria-hidden="true">
+  <button class="nav__close" id="navClose" aria-label="Close menu">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <a href="#profile">Profile</a>
+  <a href="#journey">Journey</a>
+  <a href="#companies">Companies</a>
+  <a href="#serpulix">Serpulix</a>
+  <a href="#connect">Connect</a>
+</aside>
+
+<main id="top">
+
+  <!-- ===================== OPENING ===================== -->
+  <section class="section hero" aria-label="Introduction">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div class="hero__intro">
+          <div class="hero__label reveal">
+            <span class="tick" aria-hidden="true"></span>
+            <span>Avishek &ldquo;Avi&rdquo; Agarwal</span>
+          </div>
+          <h1 class="hero__name reveal" data-delay="1">I build the systems behind better marketing <em>execution</em>.</h1>
+          <p class="hero__kicker reveal" data-delay="1">Business Builder &middot; Marketing Operator &middot; Technology Founder</p>
+          <p class="hero__statement reveal" data-delay="2">For more than 25 years I&rsquo;ve been fortunate to build businesses through nearly every major evolution of digital marketing. Today I build and run digital marketing companies&mdash;and Serpulix, an execution intelligence layer for marketing.</p>
+          <div class="hero__actions reveal" data-delay="3">
+            <a class="btn btn--solid" href="#journey">Follow the journey <span class="arrow" aria-hidden="true">&darr;</span></a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/avi-agarwal-3564704/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+            <a class="btn btn--text" href="#companies">What I build today <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+
+        <div class="hero__portrait reveal" data-delay="2">
+          <!-- PORTRAIT
+               Replace the fallback by adding the photo at: images/avi-agarwal-headshot.jpg
+               A vertical (portrait) crop looks best. If the file is missing, the
+               designed placeholder below is shown automatically — never a broken icon. -->
+          <figure class="portrait" id="portrait">
+            <img src="images/avi-agarwal-headshot.jpg" alt="Portrait of Avishek &ldquo;Avi&rdquo; Agarwal"
+                 onload="this.closest('.portrait').classList.add('has-img')"
+                 onerror="this.remove()" />
+            <figcaption class="portrait__fallback" aria-hidden="true">
+              <div class="portrait__tag">Avishek &ldquo;Avi&rdquo; Agarwal</div>
+              <div class="portrait__mono">AA</div>
+              <div class="portrait__meta">
+                <small>Professional Headshot Placeholder</small>
+                <span class="portrait__tag">Marketing&nbsp;&middot;&nbsp;Growth&nbsp;&middot;&nbsp;Technology</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Four-phase motif: Strategy → Execution → Intelligence → Growth -->
+      <div class="phases reveal" aria-label="Operating focus">
+        <div class="phases__track">
+          <div class="phase"><span class="phase__node" aria-hidden="true"></span><div class="phase__i">01</div><div class="phase__t">Strategy</div><p class="phase__d">Clear objectives and priorities.</p></div>
+          <div class="phase"><span class="phase__node" aria-hidden="true"></span><div class="phase__i">02</div><div class="phase__t">Execution</div><p class="phase__d">Disciplined, accountable delivery.</p></div>
+          <div class="phase"><span class="phase__node" aria-hidden="true"></span><div class="phase__i">03</div><div class="phase__t">Intelligence</div><p class="phase__d">Systems that surface what matters.</p></div>
+          <div class="phase"><span class="phase__node" aria-hidden="true"></span><div class="phase__i">04</div><div class="phase__t">Growth</div><p class="phase__d">Measurable, compounding outcomes.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CREDIBILITY SIGNALS (Acotel = one chapter) ===================== -->
+  <section class="signals" aria-label="Credibility signals">
+    <div class="wrap">
+      <div class="signals__grid">
+        <div class="signal reveal">
+          <div class="signal__k">Technical Foundation</div>
+          <div class="signal__v">Computer Science</div>
+          <p class="signal__s">University of Bridgeport, Connecticut</p>
+        </div>
+        <div class="signal reveal" data-delay="1">
+          <div class="signal__k">Across the Industry</div>
+          <div class="signal__v">25+ Years</div>
+          <p class="signal__s">Building through the evolution of digital marketing</p>
+        </div>
+        <div class="signal reveal" data-delay="2">
+          <div class="signal__k">Operated at Scale</div>
+          <div class="signal__v">40 Countries</div>
+          <p class="signal__s">Earlier telecom &amp; subscription work at Acotel, via ~100 operators</p>
+        </div>
+        <div class="signal reveal" data-delay="3">
+          <div class="signal__k">Focused Today</div>
+          <div class="signal__v">Founder &amp; Operator</div>
+          <p class="signal__s">Serpulix, Brandmirchi, Red Castle Services &amp; more</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROFILE — plants the central theme ===================== -->
+  <section class="section profile" id="profile" aria-labelledby="profile-h">
+    <div class="wrap">
+      <div class="profile__lead">
+        <p class="eyebrow reveal">The Short Version</p>
+        <h2 class="section-statement reveal" id="profile-h" data-delay="1">Marketing never had a shortage of data. It had a shortage of <em>intelligence</em>.</h2>
+      </div>
+
+      <div class="profile__body">
+        <aside class="profile__margin reveal">
+          <p class="annot">
+            <strong>A builder, not a bystander</strong>
+            Through most of these waves I wasn&rsquo;t just exposed to the work&mdash;I built businesses around it, ran the teams delivering it, or worked closely with the people building the platforms.
+          </p>
+        </aside>
+
+        <div class="profile__prose">
+          <p class="lead-in reveal">I&rsquo;ve spent 25+ years building businesses inside nearly every major wave of digital marketing&mdash;from websites, hosting and web design to attribution, global mobile technology, affiliate and performance marketing, programmatic, paid media and now AI.</p>
+
+          <p class="reveal">I&rsquo;ve been fortunate to see most of it up close. And along the way I watched the industry get very good at one thing in particular: <span class="hl">producing data</span>. Another dashboard, another report, another analytics tool&mdash;every few years, a new way to measure marketing.</p>
+
+          <blockquote class="pull reveal">What it produced far less often was clarity: connecting the information, understanding the context, knowing what actually mattered, and improving what teams did next.</blockquote>
+
+          <p class="reveal">That realization built up slowly, over many companies and hundreds of tools. It changed how I think&mdash;and it&rsquo;s why, today, I build and operate marketing businesses and am developing <span class="hl">Serpulix</span>. What follows is how the thinking evolved.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THE JOURNEY — one continuous story ===================== -->
+  <section class="section journey" id="journey" aria-labelledby="journey-h">
+    <div class="wrap">
+      <div class="journey__head">
+        <h2 class="reveal" id="journey-h">One continuous journey</h2>
+        <p class="reveal" data-delay="1">Not a list of jobs&mdash;a single thread. Each stage taught me something, and each lesson quietly set up the next.</p>
+      </div>
+
+      <!-- CH 01 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">01</div>
+          <div class="era__kicker">Where it started</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Computer Science &amp; first principles</span>Learning to think in systems.</h3>
+          <div class="era__copy">
+            <p>I studied Computer Science at the University of Bridgeport, with an early internship at Philip&nbsp;Morris. Computer science gave me a way of thinking I still use daily: break a problem into parts, find the logic underneath, and design a system that holds. Everything after this was, in some form, that same habit applied to marketing and business.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">To think in systems&mdash;and to trust the logic underneath any problem.</span></p>
+        </div>
+      </article>
+
+      <!-- CH 02 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">02</div>
+          <div class="era__kicker">The web goes commercial</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Hosting, web design &amp; the early internet</span>Helping businesses come online.</h3>
+          <div class="era__copy">
+            <p>At <span class="co">OLM.net</span> I spent my early career in web hosting and website design, when companies were only just establishing a presence online. I saw first-hand how businesses actually adopt technology&mdash;and how much of &ldquo;digital&rdquo; is really distribution, operations and follow-through, not just ideas.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">Distribution&mdash;and that execution matters more than ideas.</span></p>
+        </div>
+      </article>
+
+      <!-- CH 03 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">03</div>
+          <div class="era__kicker">Explaining complexity</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Teaching mathematics</span>Making the complicated make sense.</h3>
+          <div class="era__copy">
+            <p>For about three years I taught mathematics at ASA&nbsp;Institute of Technology in Brooklyn and Manhattan. Standing in front of a room builds a discipline that has shaped everything since: take something complex, find its underlying logic, and explain it clearly enough that someone else can act on it&mdash;which, later, is exactly what good measurement and good software have to do.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">How to turn complexity into something people can actually act on.</span></p>
+        </div>
+      </article>
+
+      <!-- CH 04 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">04</div>
+          <div class="era__kicker">Connecting the signals</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Marketing attribution</span>The first hint that measurement isn&rsquo;t understanding.</h3>
+          <div class="era__copy">
+            <p>At <span class="co">SiteAcuity</span> I worked on bridging offline consumer activity with online marketing behavior, when attribution and omnichannel measurement were still young. It put me on a question that never left: how do you connect fragmented signals into a real understanding of what drives outcomes?</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">That measurement without context isn&rsquo;t understanding.</span></p>
+        </div>
+      </article>
+
+      <!-- INTERLUDE 1 -->
+      <div class="interlude reveal" aria-hidden="true">
+        <span class="mark"></span>
+        <p>The industry was becoming very good at producing data.</p>
+      </div>
+
+      <!-- CH 05 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">05</div>
+          <div class="era__kicker">Operating at scale</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Global mobile technology</span>Running products across many markets at once.</h3>
+          <div class="era__copy">
+            <p>At <span class="co">Acotel</span> I worked in the mobile subscription business as downloadable content took off, with distribution across roughly 40 countries and nearly 100 telecom operators. It taught me how technology, subscriptions and operations behave at real scale&mdash;and how much discipline it takes to run one system across very different markets. One chapter of many, but the operating instincts stuck.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">How technology and operations really behave at scale.</span></p>
+        </div>
+      </article>
+
+      <!-- CH 06 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">06</div>
+          <div class="era__kicker">Paid for outcomes</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Affiliate &amp; performance marketing</span>Where accountability got real.</h3>
+          <div class="era__copy">
+            <p>My experience spans affiliate marketing, app-install marketing and lead generation&mdash;performance work I&rsquo;ve done since the early days of the discipline, and still do. When you&rsquo;re paid for outcomes rather than impressions, you stop admiring reports and start caring about what actually moves.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">Accountability&mdash;being measured on outcomes, not activity.</span></p>
+        </div>
+      </article>
+
+      <!-- CH 07 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">07</div>
+          <div class="era__kicker">Inside the ad-tech era</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Programmatic &amp; advertising technology</span>Living the evolution from the inside.</h3>
+          <div class="era__copy">
+            <p>As advertising went programmatic, I was fortunate to work across much of it&mdash;including my time at <span class="co">Bucksense</span>, and alongside some of the earliest demand-side platforms, before names like The Trade Desk became the category&rsquo;s default. I worked with SSPs like Rubicon Project and PubMatic, became an early AppLovin customer, and used Yahoo&rsquo;s advertising platform in its earlier years.</p>
+            <p>None of that was mine to take credit for. I was simply lucky to be close to the people building the rails the rest of the industry would come to depend on&mdash;and to watch, up close, how quickly the tooling multiplied.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">Automation at scale&mdash;and how fast the tooling kept multiplying.</span></p>
+        </div>
+      </article>
+
+      <!-- INTERLUDE 2 -->
+      <div class="interlude reveal" aria-hidden="true">
+        <span class="mark"></span>
+        <p>Every few years, another platform. Another dashboard. <span class="accent">Rarely more clarity.</span></p>
+      </div>
+
+      <!-- CH 08 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">08</div>
+          <div class="era__kicker">Building and running the work</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">Digital marketing &amp; agency operations</span>From channels to operations.</h3>
+          <div class="era__copy">
+            <p>I went on to build and operate digital marketing companies delivering across SEO, paid search, social, display, local, OTT and connected TV, reputation&mdash;and now AI search. Owning the operations&mdash;the teams, the quality assurance, the client portfolios&mdash;showed me where marketing actually breaks: not in strategy, and not in reporting, but in the messy space between them, where execution lives.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">That execution is far harder than strategy.</span></p>
+        </div>
+      </article>
+
+      <!-- CH 09 -->
+      <article class="era reveal">
+        <div class="era__rail">
+          <div class="era__num">09</div>
+          <div class="era__kicker">The pattern becomes clear</div>
+        </div>
+        <div class="era__main">
+          <h3 class="era__title"><span class="stage">AI &amp; marketing intelligence</span>The shortage was never data.</h3>
+          <div class="era__copy">
+            <p>After years and hundreds of dashboards, analytics tools and reporting systems&mdash;several of which I helped build myself&mdash;a pattern was impossible to ignore. Even as AI arrived, the industry kept getting better at producing information and no better at deciding what to do with it. The hard part was never collecting more; it was connecting information, understanding context, knowing what mattered, and improving what teams did next.</p>
+          </div>
+          <p class="era__lesson"><span class="k">What it taught me</span><span class="t">That intelligence matters more than more information.</span></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== THE WAVES — breadth as context ===================== -->
+  <section class="section timeline" aria-labelledby="waves-h">
+    <div class="wrap">
+      <div class="timeline__head">
+        <p class="eyebrow reveal">In Context</p>
+        <h2 class="reveal" id="waves-h" data-delay="1">Building through the waves</h2>
+        <p class="reveal" data-delay="1">The story above runs alongside the story of digital marketing itself. Not a list of skills&mdash;just the waves I was fortunate to build businesses inside as each one arrived.</p>
+      </div>
+
+      <div class="timeline__track reveal">
+        <div class="wave"><div class="wave__era">The web</div><h3 class="wave__name">Getting online</h3><p class="wave__items">Websites, hosting, web design</p></div>
+        <div class="wave"><div class="wave__era">Measurement</div><h3 class="wave__name">Attribution</h3><p class="wave__items">Analytics, omnichannel measurement</p></div>
+        <div class="wave"><div class="wave__era">Mobile &amp; telecom</div><h3 class="wave__name">Subscriptions</h3><p class="wave__items">Global distribution, carrier billing</p></div>
+        <div class="wave"><div class="wave__era">Performance</div><h3 class="wave__name">Direct response</h3><p class="wave__items">Affiliate, lead generation, app install</p></div>
+        <div class="wave"><div class="wave__era">Search &amp; social</div><h3 class="wave__name">Owned demand</h3><p class="wave__items">SEO, paid search, social advertising</p></div>
+        <div class="wave"><div class="wave__era">Ad technology</div><h3 class="wave__name">Programmatic</h3><p class="wave__items">Display, ad serving, DSPs, SSPs, RTB</p></div>
+        <div class="wave"><div class="wave__era">New screens &amp; local</div><h3 class="wave__name">Everywhere</h3><p class="wave__items">OTT, connected TV, local marketing</p></div>
+        <div class="wave"><div class="wave__era">Today</div><h3 class="wave__name">AI &amp; intelligence</h3><p class="wave__items">AI search, execution intelligence</p></div>
+      </div>
+
+      <p class="timeline__principle reveal">The technologies changed. <span class="b">The principles rarely did.</span></p>
+      <p class="timeline__note reveal">Across many of these, I wasn&rsquo;t simply present&mdash;I built a business, ran the team, or worked closely with the companies pioneering that wave. Every new platform changed how marketing was executed; very few changed how businesses actually grow. That&rsquo;s the thread I kept pulling on.</p>
+    </div>
+  </section>
+
+  <!-- ===================== WHAT I BUILD TODAY ===================== -->
+  <section class="section companies" id="companies" aria-labelledby="companies-h">
+    <div class="wrap">
+      <div class="eco__head">
+        <p class="eyebrow reveal">Today</p>
+        <h2 class="section-statement reveal" id="companies-h" data-delay="1" style="max-width:20ch; margin-top:1rem;">What I build and operate now</h2>
+        <p class="reveal" data-delay="1">Everything above leads here. Today I build and operate businesses&mdash;three digital marketing companies I own, a strategic role with an established agency, and the long-term focus all of it points to: Serpulix. Different markets, one throughline: turning marketing information into better execution. These aren&rsquo;t ventures I&rsquo;ve stepped back from&mdash;they&rsquo;re where I spend my days.</p>
+      </div>
+
+      <!-- BLOCK 1 — COMPANIES I BUILD & OPERATE -->
+      <div class="work__block">
+        <div class="work__subhead reveal">
+          <span class="n">01</span>
+          <h3>Companies I Build &amp; Operate</h3>
+        </div>
+        <div class="venture-grid">
+          <article class="venture reveal">
+            <div class="venture__top">
+              <!-- Logo option: <img src="images/brandmirchi-logo.svg" alt="Brandmirchi" class="venture__logo"> -->
+              <h3 class="venture__name">Brandmirchi</h3>
+              <div class="venture__pos">Data-Driven Digital Growth Agency</div>
+            </div>
+            <p class="venture__desc">The general-market agency I built to prove the model: strategy and execution across paid media, organic visibility, content, websites and analytics&mdash;run as an extension of a client&rsquo;s team. My role: founder and operator. It&rsquo;s where I stay closest to the daily reality of marketing execution.</p>
+            <div class="venture__cta"><a class="linkline" href="https://www.brandmirchi.com/" target="_blank" rel="noopener noreferrer">Visit Brandmirchi <span class="arrow" aria-hidden="true">&#8599;</span></a></div>
+          </article>
+
+          <article class="venture reveal" data-delay="1">
+            <div class="venture__top">
+              <!-- Logo option: <img src="images/redcastle-logo.svg" alt="Red Castle Services" class="venture__logo"> -->
+              <h3 class="venture__name">Red Castle Services</h3>
+              <div class="venture__pos">Healthcare Growth &amp; Visibility</div>
+            </div>
+            <p class="venture__desc">Built to take that operating model deep into one demanding vertical&mdash;healthcare&mdash;helping practices, provider groups and health organizations win visibility and patients across Google, Maps, paid media, reputation and emerging AI search. My role: founder and operator.</p>
+            <div class="venture__cta"><a class="linkline" href="https://www.redcastleservices.com/" target="_blank" rel="noopener noreferrer">Visit Red Castle Services <span class="arrow" aria-hidden="true">&#8599;</span></a></div>
+          </article>
+
+          <article class="venture reveal" data-delay="1">
+            <div class="venture__top">
+              <!-- Logo option: <img src="images/chipper-logo.svg" alt="Chipper Digital" class="venture__logo"> -->
+              <h3 class="venture__name">Chipper Digital</h3>
+              <div class="venture__pos">Impact-Focused Digital Agency</div>
+            </div>
+            <p class="venture__desc">Built for mission-driven work&mdash;healthcare, public health, government and LGBTQ+ audiences&mdash;where authentic representation and measurable execution matter in equal measure. My role: founder and operator.</p>
+            <div class="venture__cta"><a class="linkline" href="https://chipperdigital.io/" target="_blank" rel="noopener noreferrer">Visit Chipper Digital <span class="arrow" aria-hidden="true">&#8599;</span></a></div>
+          </article>
+
+          <article class="venture reveal" data-delay="1" style="border-bottom:1px solid var(--line);">
+            <div class="venture__top">
+              <h3 class="venture__name">Serpulix</h3>
+              <div class="venture__pos">Marketing Execution Intelligence &mdash; Launching Soon</div>
+            </div>
+            <p class="venture__desc">My primary long-term focus: the software all of this experience points toward, built to close the exact gap the agencies live with every day. The full story is just below.</p>
+            <div class="venture__cta"><a class="linkline" href="#serpulix">Why Serpulix exists <span class="arrow" aria-hidden="true">&darr;</span></a></div>
+          </article>
+        </div>
+        <p class="timeline__note reveal" style="max-width:64ch;">Running these companies is where I see the same gap every day&mdash;plenty of data, plenty of tools, and still a hard climb from reporting to execution. That&rsquo;s the gap Serpulix is built to close.</p>
+      </div>
+
+      <!-- BLOCK 2 — STRATEGIC ROLE -->
+      <div class="work__block">
+        <div class="work__subhead reveal">
+          <span class="n">02</span>
+          <h3>Strategic Role</h3>
+        </div>
+        <div class="role-solo reveal">
+          <div>
+            <div class="role-solo__co">Wheeler Advertising</div>
+            <div class="role-solo__title">Director of Marketing Strategy &amp; Growth</div>
+          </div>
+          <div>
+            <p class="role-solo__desc">Alongside my own companies, I help shape digital marketing and growth strategy across Wheeler Advertising&rsquo;s dealership portfolio&mdash;an established agency serving RV, automotive and powersports retailers. My work spans campaign performance, geographic and competitive opportunity, and execution quality across accounts, together with strategic advisory on how the agency operates.</p>
+            <div class="role-solo__links role__links">
+              <a class="linkline" href="https://wheeleradvertising.com/" target="_blank" rel="noopener noreferrer">Visit Wheeler Advertising <span class="arrow" aria-hidden="true">&#8599;</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             WEBIMAX & VERTOZ — HIDDEN UNTIL FINALIZED.
+             Do not un-comment until the title is confirmed, the relationship
+             is formally active, and WebiMax and Vertoz have approved the public
+             wording. If the role becomes SVP/EVP, update the title accordingly.
+        <div class="role-solo reveal" style="margin-top:clamp(1.6rem,3vw,2.2rem);">
+          <div>
+            <div class="role-solo__co">WebiMax &amp; Vertoz</div>
+            <div class="role-solo__title">Strategic Partner</div>
+          </div>
+          <div>
+            <p class="role-solo__desc">Strategic partner to WebiMax and Vertoz on growth, digital marketing operations and execution systems.</p>
+          </div>
+        </div>
+             ============================================================ -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THE REALIZATION — emotional moment ===================== -->
+  <section class="section moment" aria-labelledby="moment-h">
+    <div class="wrap">
+      <p class="eyebrow reveal" id="moment-h">The Realization</p>
+      <div class="moment__body">
+        <p class="reveal">For more than two decades I watched marketing grow more sophisticated. Every year brought another platform, another channel, another dashboard, another report&mdash;always <span class="soft">more data.</span></p>
+        <p class="reveal" data-delay="1">And yet, somehow, execution only grew harder&mdash;more fragmented, not less. That contradiction has stayed with me ever since.</p>
+        <p class="reveal turn" data-delay="1">Eventually it was clear: the industry didn&rsquo;t need one more dashboard. It needed something that could turn all of that information into better execution.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERPULIX — vision-first ===================== -->
+  <section class="section bridge" id="serpulix" aria-labelledby="serpulix-h">
+    <svg class="bridge__lines" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#c9a06f" stroke-width="1" opacity="0.5">
+        <path d="M0,40 C420,60 720,190 1180,200" />
+        <path d="M0,120 C420,130 720,195 1180,200" />
+        <path d="M0,210 C420,200 720,200 1180,200" />
+        <path d="M0,300 C420,270 720,205 1180,200" />
+        <path d="M0,370 C420,330 720,210 1180,200" />
+      </g>
+      <circle cx="1180" cy="200" r="4" fill="#dcb684" />
+    </svg>
+    <div class="wrap bridge__inner">
+      <div class="feature__status"><span class="dot" aria-hidden="true"></span> Launching Soon &mdash; my primary long-term focus</div>
+      <!-- Logo option: replace the name below with <img src="images/serpulix-logo.svg" alt="Serpulix"> -->
+      <h2 class="svision__name" id="serpulix-h">Serpulix</h2>
+      <div class="svision__pos">An Execution Intelligence Layer for Marketing</div>
+
+      <!-- The memorable triad -->
+      <div class="triad reveal" role="list">
+        <div class="triad__col" role="listitem"><div class="triad__k">Analytics</div><div class="triad__t">tells us what happened.</div></div>
+        <div class="triad__col" role="listitem"><div class="triad__k">Automation</div><div class="triad__t">helps us do more.</div></div>
+        <div class="triad__col is-focus" role="listitem"><div class="triad__k">Execution Intelligence</div><div class="triad__t">helps us understand what should happen next.</div></div>
+      </div>
+
+      <div class="svision__grid">
+        <div>
+          <p class="reveal"><span class="kb">I didn&rsquo;t set out to build another SEO tool, PPC platform or reporting dashboard.</span> The industry has no shortage of those. Each solved one problem&mdash;and each produced more data, while marketing execution only became more fragmented.</p>
+          <p class="reveal">Teams still run on disconnected software, manual quality assurance, spreadsheets and reactive reporting. The intelligence that should tie it together&mdash;what&rsquo;s working, what&rsquo;s breaking, what matters most, what to do next&mdash;mostly lives in people&rsquo;s heads, if it exists at all.</p>
+        </div>
+        <div>
+          <p class="svision__closing reveal" data-delay="1">Serpulix is being built as that missing layer&mdash;a system that connects information, identifies what matters most, continuously monitors execution, surfaces opportunities, strengthens accountability, and helps teams <em>decide what happens next</em>.</p>
+          <p class="svision__note reveal" data-delay="1">It brings SEO, paid media, local, reputation, content, AI visibility and quality assurance into one connected view&mdash;but the modules are supporting detail. The point is the intelligence between them. In truth, Serpulix is less a product than a point of view: the way I&rsquo;ve learned to think about marketing, turned into software.</p>
+          <div class="svision__cta">
+            <a class="linkline" href="https://serpulix.com/" target="_blank" rel="noopener noreferrer">Explore Serpulix <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AREAS OF CONTRIBUTION ===================== -->
+  <section class="section value" aria-labelledby="value-h">
+    <div class="wrap">
+      <div class="value__head">
+        <div>
+          <p class="eyebrow reveal">Contribution</p>
+          <h2 class="reveal" id="value-h" data-delay="1" style="margin-top:1rem;">Where I create value</h2>
+        </div>
+        <p class="reveal" data-delay="1">Different points of leverage in one operating system&mdash;from building the business through to the technology underneath it.</p>
+      </div>
+
+      <div class="value__system">
+        <div class="vcell reveal"><span class="vcell__node" aria-hidden="true"></span><div class="vcell__i">01</div><h3 class="vcell__t">Building Businesses</h3><p class="vcell__d">Starting, operating and growing companies&mdash;connecting a market opportunity to the team, systems and execution that realize it.</p></div>
+        <div class="vcell reveal" data-delay="1"><span class="vcell__node" aria-hidden="true"></span><div class="vcell__i">02</div><h3 class="vcell__t">Marketing Operations</h3><p class="vcell__d">Clearer processes, accountability and execution systems across teams, clients and channels.</p></div>
+        <div class="vcell reveal" data-delay="2"><span class="vcell__node" aria-hidden="true"></span><div class="vcell__i">03</div><h3 class="vcell__t">Digital Marketing</h3><p class="vcell__d">Across paid media, performance and affiliate marketing, app installs and lead generation, SEO, AI visibility, content and local.</p></div>
+        <div class="vcell reveal"><span class="vcell__node" aria-hidden="true"></span><div class="vcell__i">04</div><h3 class="vcell__t">Marketing Technology</h3><p class="vcell__d">Turning recurring operational challenges into useful software, intelligence and scalable workflows.</p></div>
+        <div class="vcell reveal" data-delay="1"><span class="vcell__node" aria-hidden="true"></span><div class="vcell__i">05</div><h3 class="vcell__t">Product &amp; Systems</h3><p class="vcell__d">Connecting customer needs, execution realities and product priorities so technology solves real problems.</p></div>
+        <div class="vcell reveal" data-delay="2"><span class="vcell__node" aria-hidden="true"></span><div class="vcell__i">06</div><h3 class="vcell__t">Strategic Partnerships</h3><p class="vcell__d">Helping organizations evaluate opportunities, improve delivery and align strategy with execution.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OPERATING PHILOSOPHY ===================== -->
+  <section class="section philo" aria-labelledby="philo-h">
+    <div class="wrap">
+      <div class="philo__grid">
+        <div class="philo__label reveal" id="philo-h">How I Think<br />About Marketing</div>
+        <div>
+          <p class="philo__primary reveal">Good marketing isn&rsquo;t a collection of campaigns, and it isn&rsquo;t another dashboard. It&rsquo;s a connected operating system in which strategy, people, technology, execution and accountability <em>work together</em>.</p>
+          <p class="philo__secondary reveal" data-delay="1">The strongest organizations don&rsquo;t just rely on reports about what already happened. They build systems that continuously identify what matters, what&rsquo;s being missed, and what should happen next. After 25 years, that&rsquo;s the belief everything I build comes back to.</p>
+          <p class="philo__coda reveal" data-delay="1">Platforms evolve. <em>Clear thinking compounds.</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONNECT ===================== -->
+  <section class="section connect" id="connect" aria-labelledby="connect-h">
+    <div class="wrap">
+      <div class="connect__grid">
+        <div>
+          <p class="eyebrow bridge__eyebrow reveal">Connect</p>
+          <h2 class="reveal" id="connect-h" data-delay="1" style="margin-top:1.2rem;">Let&rsquo;s exchange ideas</h2>
+          <p class="reveal" data-delay="1">If you&rsquo;re building something ambitious, I&rsquo;d enjoy comparing notes. I always like conversations with founders, operators and people who enjoy solving difficult problems&mdash;far more than pitches or agendas.</p>
+          <p class="reveal" data-delay="1">Marketing, technology, systems, business building, AI&mdash;or just an interesting problem&mdash;it&rsquo;s all fair game. Some of the best opportunities in my career started as conversations rather than plans. I&rsquo;m still learning, and always happy to trade ideas.</p>
+        </div>
+        <div class="connect__actions reveal" data-delay="2">
+          <!-- Contact email: avi@brandmirchi.com (confirmed). To change it later, update
+               both the visible label and the mailto: link below, plus the footer Email link. -->
+          <a class="connect__phone" href="mailto:avi@brandmirchi.com"><small>Email</small>avi@brandmirchi.com</a>
+          <div class="connect__btns">
+            <a class="btn btn--on-dark" href="mailto:avi@brandmirchi.com">Email Avi</a>
+            <a class="btn btn--on-dark-ghost" href="https://www.linkedin.com/in/avi-agarwal-3564704/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+          </div>
+          <p class="connect__tel"><a href="tel:+15712014578">Or call &mdash; (571) 201-4578</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <div class="footer__name">Avishek &ldquo;Avi&rdquo; Agarwal</div>
+        <div class="footer__desc">Marketing Operator &middot; Growth Strategist &middot; SaaS Founder</div>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#profile">Profile</a>
+        <a href="#journey">Journey</a>
+        <a href="#companies">Companies</a>
+        <a href="#serpulix">Serpulix</a>
+        <a href="https://www.linkedin.com/in/avi-agarwal-3564704/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:avi@brandmirchi.com">Email</a>
+      </nav>
+    </div>
+    <hr class="footer__rule" />
+    <div class="footer__bottom">
+      <span>&copy; <span id="year">2026</span> Avishek Agarwal. All rights reserved.</span>
+      <span>Based in New Jersey. Working across the United States and global markets.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== STRUCTURED DATA (Person) ===================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://YOUR-PERSONAL-DOMAIN.com/#avi",
+      "name": "Avishek Agarwal",
+      "alternateName": "Avi Agarwal",
+      "jobTitle": "Marketing Operator, Growth Strategist & SaaS Founder",
+      "description": "Marketing Operator, Growth Strategist and SaaS Founder with experience spanning computer science, early internet businesses, marketing attribution, global telecommunications, programmatic advertising and digital agency operations.",
+      "url": "https://YOUR-PERSONAL-DOMAIN.com/",
+      "sameAs": [
+        "https://www.linkedin.com/in/avi-agarwal-3564704/"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Bridgeport"
+      },
+      "affiliation": [
+        { "@type": "Organization", "name": "Serpulix", "url": "https://serpulix.com/" },
+        { "@type": "Organization", "name": "Brandmirchi", "url": "https://www.brandmirchi.com/" },
+        { "@type": "Organization", "name": "Red Castle Services", "url": "https://www.redcastleservices.com/" },
+        { "@type": "Organization", "name": "Chipper Digital", "url": "https://chipperdigital.io/" },
+        { "@type": "Organization", "name": "Wheeler Advertising", "url": "https://wheeleradvertising.com/" }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "name": "Serpulix",
+      "url": "https://serpulix.com/",
+      "description": "Marketing execution intelligence platform for agencies and marketing teams.",
+      "founder": { "@id": "https://YOUR-PERSONAL-DOMAIN.com/#avi" }
+    }
+  ]
+}
+</script>
+
+<!-- ===================== BEHAVIOR (minimal, progressive) ===================== -->
+<script>
+(function(){
+  "use strict";
+  var docEl = document.documentElement;
+  try {
+
+  // Current year
+  var y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
+
+  // Sticky nav border when scrolled
+  var nav = document.getElementById("nav");
+  var onScroll = function(){
+    if (window.scrollY > 8) nav.classList.add("is-stuck");
+    else nav.classList.remove("is-stuck");
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive:true });
+
+  // Mobile menu
+  var toggle = document.getElementById("navToggle");
+  var panel  = document.getElementById("navPanel");
+  var scrim  = document.getElementById("navScrim");
+  var close  = document.getElementById("navClose");
+  function openMenu(){
+    panel.classList.add("is-open"); scrim.classList.add("is-open"); scrim.hidden = false;
+    toggle.setAttribute("aria-expanded","true"); panel.setAttribute("aria-hidden","false");
+  }
+  function closeMenu(){
+    panel.classList.remove("is-open"); scrim.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded","false"); panel.setAttribute("aria-hidden","true");
+    setTimeout(function(){ scrim.hidden = true; }, 320);
+  }
+  if (toggle) toggle.addEventListener("click", openMenu);
+  if (close)  close.addEventListener("click", closeMenu);
+  if (scrim)  scrim.addEventListener("click", closeMenu);
+  panel.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", closeMenu); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+
+  // Reveal on scroll (respects reduced motion)
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reveals = document.querySelectorAll(".reveal");
+  if (reduce || !("IntersectionObserver" in window)){
+    reveals.forEach(function(el){ el.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("is-in"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    reveals.forEach(function(el){ io.observe(el); });
+    // Failsafe: reveal anything already on screen at load even if the observer is slow.
+    requestAnimationFrame(function(){
+      reveals.forEach(function(el){
+        var r = el.getBoundingClientRect();
+        if (r.top < (window.innerHeight || 0) && r.bottom > 0) el.classList.add("is-in");
+      });
+    });
+  }
+
+  // Active nav link based on section in view
+  var linkMap = {};
+  document.querySelectorAll(".nav__links a").forEach(function(a){
+    var id = a.getAttribute("href").slice(1);
+    if (id) linkMap[id] = a;
+  });
+  var sections = ["profile","journey","companies","serpulix","connect"]
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  if ("IntersectionObserver" in window){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var id = en.target.id;
+        var link = linkMap[id] || null;
+        if (!link) return;
+        if (en.isIntersecting){
+          Object.keys(linkMap).forEach(function(k){ linkMap[k].classList.remove("is-active"); });
+          link.classList.add("is-active");
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    sections.forEach(function(s){ spy.observe(s); });
+  }
+
+  } catch (err) {
+    // If any of the above fails, guarantee the page is readable — never blank.
+    docEl.classList.remove("js");
+    var all = document.querySelectorAll(".reveal");
+    for (var i = 0; i < all.length; i++){ all[i].classList.add("is-in"); }
+  }
+})();
+</script>
+</body>
+</html>
